@@ -17,7 +17,7 @@
 
    下载完了之后启动docker
 
-    $ sudo /etc/init.d/docker
+    $ sudo /etc/init.d/docker start
   
    执行 sudo docker 发现docker已经咱装成功了
 
