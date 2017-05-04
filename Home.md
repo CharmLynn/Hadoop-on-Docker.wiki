@@ -83,7 +83,8 @@
    Ⅰ）、创建工作用户，我们命名为hadoop，并为之创建密钥
 
     $ adduser hadoop   #一路回车
-    $ su - hadoop;ssh-keygen -t rsa
+    $ su - hadoop;
+    $ ssh-keygen -t rsa
    这时 cd ~/.ssh  发现有 id_rsa和id_rsa.pub 我们继续设置免密码登录
 
     $ cd .ssh ; ll
@@ -98,7 +99,7 @@
    Ⅱ）、下载java，并配置环境
    从稳定性上考虑比较主流的方式是增加oracle的源，不太推荐用java的open-sdk
 
-    $ sudo apt-get install python-software-properties install software-properties-common #已经安装请忽略
+    $ sudo apt-get install python-software-properties software-properties-common #已经安装请忽略
     $ sudo add-apt-repository ppa:webupd8team/java
     $ sudo apt-get update
     $ sudo apt-get install oracle-java7-installer
