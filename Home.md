@@ -102,7 +102,7 @@
     $ sudo apt-get install python-software-properties software-properties-common #已经安装请忽略
     $ sudo add-apt-repository ppa:webupd8team/java
     $ sudo apt-get update
-    $ sudo apt-get install oracle-java7-installer
+    $ sudo apt-get install oracle-java8-installer
    配置工作用户的java环境变量.vim ~/.bashrc
 
     export JAVA_HOME=/usr/lib/jvm/java-7-oracle
