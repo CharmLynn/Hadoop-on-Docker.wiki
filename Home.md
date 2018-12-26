@@ -42,6 +42,8 @@
 
 2、docker 常用命令：
    
+    $ docker search superset                    #查看可用的镜像
+
     $ docker images                             # 查看所有images
 
     $ docker ps                                 # 查看所有活动容器
