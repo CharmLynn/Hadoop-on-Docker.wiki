@@ -101,7 +101,7 @@
    Ⅱ）、下载java，并配置环境
    从稳定性上考虑比较主流的方式是增加oracle的源，不太推荐用java的open-sdk
 
-    $ sudo apt-get install python-software-properties software-properties-common #已经安装请忽略
+    $ sudo apt-get install software-properties-common #已经安装请忽略
     $ sudo add-apt-repository ppa:webupd8team/java
     $ sudo apt-get update
     $ sudo apt-get install oracle-java8-installer
